@@ -1,0 +1,64 @@
+.projetos-box{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    
+}
+
+.projetos-card{
+    background: var(--vidro);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--vidro);
+    backdrop-filter: blur(5px);
+    overflow: hidden;
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+
+.projetos-card a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.projetos-imagens{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.titulo-projetos{
+    text-align: center;
+    font-size: 2.5rem;
+    color: rgba(226,232,240,0.8);
+
+}
+
+.titulo-meus-projetos{
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: var(--secundaria);
+    font-size: 60px;
+
+}
+
+.paragrafo-projetos{
+    color: rgba(226,232,240,0.8);
+    line-height: 0.25rem;
+    line-height: 1.25rem;
+    
+}
+
+.projetos-card:hover{
+    box-shadow: 0 10px 20px rgba(79,70,229,0.2);
+    transform: translateY(-10px) scale(1.03);
+}
+
+.box-descricao-projetos{
+    padding: 1.5rem;
+
+}

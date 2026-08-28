@@ -1,0 +1,32 @@
+.Perfil{
+    width: 350px;
+    height: 350px;
+    box-shadow: 0 0 20px rgba(79,70,229,0.3);
+    border-radius: 50%;
+    border: 4px solid var(--vidro);
+}
+
+.cabecalho{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+h1{
+    font-size: 3.5rem;
+    font-weight: bold;   
+    margin: 6px; 
+    color: var(--secundaria);
+}
+
+.inicio-subtitulo{
+    font-size: 1.5rem;
+    color: var(--claro);
+}
+
+.inicio-descricao{
+    font-size: 1.25rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}

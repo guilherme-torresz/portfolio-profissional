@@ -1,0 +1,37 @@
+.sobre{
+    padding: 6rem 2rem;
+}
+
+
+.sobre-box{
+    padding: 3rem;
+    max-width: 800px;
+    margin: 0 auto;
+    backdrop-filter: blur(10px);
+
+}
+
+.sobre-titulo{
+    font-size: 3rem;
+    color: var(--claro);
+    border-radius: 16px;
+    text-align: center;
+    color: var(--secundaria);
+    position: relative;
+    z-index: 2;
+    margin-bottom: -3rem;
+}
+
+.sobre-paragrafo{
+    color: var(--claro);
+    font-size: 1.25rem;
+    border-radius: 16px;
+    border: 1px solid var(--vidro);
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.05);
+    margin-bottom: 2px;
+    padding: 1.5rem;
+    position: relative;
+    z-index: 1;
+
+}
