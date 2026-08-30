@@ -1,16 +1,21 @@
-# React + Vite
+Portfólio pessoal desenvolvido para apresentar meus projetos e trajetória como estudante de Análise e Desenvolvimento de Sistemas.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🔗 Acesse o site ao aqui: https://guilherme-torresz.github.io/portfolio-profissional/
 
-Currently, two official plugins are available:
+## Sobre
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Este projeto reúne minha apresentação pessoal, um pouco sobre minha trajetória, os projetos que venho desenvolvendo e formas de contato, tudo em uma página navegável.
 
-## React Compiler
+## Tecnologias utilizadas
+React
+Vite
+CSS3
+React Icons
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Cada seção do site é um componente independente, com seu próprio arquivo de estilos, organizado por responsabilidades.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Funcionalidades
+Navegação suave entre seções via menu fixo;
+Layout responsivo;
+Cards de projetos clicáveis, redirecionando para os repositórios no GitHub;
+Ícones de redes sociais com efeito de hover.
